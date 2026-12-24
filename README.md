@@ -1,6 +1,8 @@
 # AI Analyst for Power BI
 
 An AI-powered desktop application built with **Python and Tkinter** to help users interact with and analyze data related to Power BI.
+<img width="1351" height="696" alt="Screenshot 2026-12-23 112241" src="https://github.com/user-attachments/assets/fa1a6c5c-a78c-4998-b08f-61f72dc73d45" />
+
 
 ## Features
 
@@ -44,7 +46,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 ### 3. Open the Project Folder
 
 ```bash
-cd AI-Analyst-Power-BI
+cd AI_Analyst
 ```
 
 ### 4. Run the Application
